@@ -1,0 +1,387 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 32px;
+  background:
+    radial-gradient(circle at top left, rgba(225, 204, 138, 0.28), transparent 24%),
+    radial-gradient(circle at top right, rgba(205, 89, 44, 0.18), transparent 28%),
+    linear-gradient(180deg, #f7f0e2 0%, #efe4d1 100%);
+  color: #221b12;
+}
+
+.hero-panel,
+.stat-card,
+.sheet-panel,
+.detail-card {
+  border: 1px solid rgba(62, 44, 24, 0.14);
+  background: rgba(255, 250, 241, 0.86);
+  box-shadow: 0 18px 40px rgba(90, 57, 18, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.hero-panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px;
+  border-radius: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9d5d2f;
+}
+
+.hero-panel h1 {
+  margin: 0;
+  max-width: 12ch;
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  line-height: 0.94;
+}
+
+.hero-copy {
+  max-width: 62ch;
+  margin: 14px 0 0;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #5d4c3e;
+}
+
+.hero-actions,
+.detail-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+}
+
+.primary-button,
+.secondary-button,
+.link-button {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 18px;
+  font: inherit;
+  cursor: pointer;
+  transition:
+    transform 140ms ease,
+    box-shadow 140ms ease,
+    background 140ms ease;
+}
+
+.primary-button {
+  background: linear-gradient(135deg, #b13f1f, #da6723);
+  color: #fff7f0;
+  box-shadow: 0 14px 24px rgba(177, 63, 31, 0.22);
+}
+
+.secondary-button {
+  background: rgba(255, 255, 255, 0.72);
+  color: #5f3618;
+  border: 1px solid rgba(95, 54, 24, 0.12);
+}
+
+.link-button {
+  background: rgba(177, 63, 31, 0.09);
+  color: #8f4218;
+  padding: 8px 14px;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.link-button:hover,
+.sheet-row:hover {
+  transform: translateY(-1px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.stat-card {
+  padding: 22px;
+  border-radius: 24px;
+}
+
+.stat-label,
+.detail-label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9d6e49;
+}
+
+.stat-card strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 2.3rem;
+}
+
+.stat-subtext {
+  display: block;
+  margin-top: 10px;
+  color: #685543;
+}
+
+.workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(340px, 0.8fr);
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.sheet-panel,
+.detail-card {
+  border-radius: 28px;
+}
+
+.sheet-panel {
+  padding: 20px;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) 220px 180px;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-input,
+.toolbar-select,
+.form-card input,
+.form-card select,
+.cell-qty input {
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(92, 65, 44, 0.16);
+  background: rgba(255, 255, 255, 0.82);
+  padding: 12px 14px;
+  font: inherit;
+  color: inherit;
+}
+
+.sheet-table {
+  overflow: hidden;
+  border-radius: 22px;
+  border: 1px solid rgba(92, 65, 44, 0.12);
+}
+
+.sheet-head,
+.sheet-row {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1.7fr) 90px 110px 160px 90px;
+  align-items: center;
+  gap: 10px;
+}
+
+.sheet-head {
+  padding: 14px 18px;
+  background: rgba(185, 125, 74, 0.1);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #8a5a33;
+}
+
+.sheet-row {
+  width: 100%;
+  padding: 16px 18px;
+  border: 0;
+  border-top: 1px solid rgba(92, 65, 44, 0.08);
+  background: rgba(255, 255, 255, 0.72);
+  text-align: left;
+  cursor: pointer;
+}
+
+.sheet-row.active {
+  background: rgba(255, 236, 215, 0.92);
+}
+
+.cell-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.cell-item strong {
+  font-size: 1rem;
+}
+
+.cell-item small {
+  color: #7b6757;
+}
+
+.cell-checkbox input {
+  width: 18px;
+  height: 18px;
+}
+
+.cell-qty input {
+  max-width: 72px;
+}
+
+.cell-item-number {
+  font-size: 0.9rem;
+  color: #7b6757;
+}
+
+.match-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.match-pill.cart,
+.match-pill.exact {
+  background: rgba(80, 143, 78, 0.14);
+  color: #2f6a36;
+}
+
+.match-pill.alternate {
+  background: rgba(214, 140, 32, 0.16);
+  color: #8f5a00;
+}
+
+.match-pill.pick {
+  background: rgba(176, 67, 52, 0.14);
+  color: #913527;
+}
+
+.detail-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.detail-card {
+  padding: 22px;
+}
+
+.detail-card h2 {
+  margin: 10px 0 8px;
+  font-size: 1.8rem;
+}
+
+.detail-note {
+  margin: 0;
+  line-height: 1.6;
+  color: #624f41;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.detail-meta span {
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: rgba(142, 98, 54, 0.09);
+  color: #7b5431;
+}
+
+.form-card {
+  display: grid;
+  gap: 14px;
+}
+
+.form-card label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+  color: #533a23;
+}
+
+.cart-list {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.cart-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.74);
+}
+
+@media (max-width: 1080px) {
+  .workspace-grid,
+  .stats-grid,
+  .toolbar,
+  .hero-panel {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .hero-panel {
+    gap: 18px;
+  }
+
+  .hero-panel h1 {
+    max-width: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .sheet-head {
+    display: none;
+  }
+
+  .sheet-row {
+    grid-template-columns: 52px minmax(0, 1fr);
+    grid-template-areas:
+      'check item'
+      'check qty'
+      'check itemno'
+      'check match'
+      'check action';
+  }
+
+  .cell-checkbox {
+    grid-area: check;
+  }
+
+  .cell-item {
+    grid-area: item;
+  }
+
+  .cell-qty {
+    grid-area: qty;
+  }
+
+  .cell-item-number {
+    grid-area: itemno;
+  }
+
+  .match-pill {
+    grid-area: match;
+    justify-self: start;
+  }
+
+  .cell-action {
+    grid-area: action;
+  }
+}
